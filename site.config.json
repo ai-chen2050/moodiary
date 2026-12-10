@@ -1,18 +1,24 @@
 {
-  "//": "站点的唯一真相源。产品名、卖点、FAQ、链接改这里，跑 make geo 同步到 llms.txt / llms-full.txt / sitemap.xml / robots.txt / 各页 JSON-LD。手改那些生成物会在下次生成时被覆盖。",
-  "//i18n": "⚠️ 多语站：**面向用户的文本都可以写成 {\"zh-CN\": \"…\", \"en\": \"…\"}**（name / tagline / description / features / faq / differentiators / keywords / pages[].description 都支持），取不到当前语言时退回配置里的第一门语言。写成裸字符串也兼容 —— 那表示两门语言共用同一句。只翻页面正文、把这些字段留成单语，结果是英文页拿到中文的 meta description 和中文的 FAQ 结构化数据。",
   "site": {
-    "//name": "单语站直接写字符串；多语站写 {\"zh-CN\": \"中文名\", \"en\": \"English Name\"}",
-    "name": "心迹",
-    "//altNames": "别名。生成时会自动去掉与当前语言主名相同的那一个",
+    "name": {
+      "zh-CN": "心迹",
+      "en": "Moodiary"
+    },
     "altNames": [
-      "moodiary-site"
+      "Moodiary",
+      "心迹",
+      "ai-stable"
     ],
-    "domain": "https://example.com",
-    "tagline": "一句话说清你是什么、给谁用",
-    "description": "两到三句的完整描述。这段会出现在 meta description、og:description、llms.txt 的摘要里——写给人看，也写给 AI 看。",
+    "domain": "https://ai-chen2050.github.io/moodiary",
+    "tagline": {
+      "zh-CN": "一片跟着你状态变化的天空",
+      "en": "A sky that shifts with how you feel"
+    },
+    "description": {
+      "zh-CN": "心迹是一款完全在手机本地运行的状态记录与自我关怀应用：说一句话、拍一张照、跟着云团呼吸一次，今天就被轻轻记下来。天空与云团萌宠随你的状态变化，四页（天象、留痕、节律、成就）帮你看见自己的节律。没有账号、没有服务器、没有广告，照片零上传。",
+      "en": "Moodiary is a state-tracking and self-care app that runs entirely on your phone: say a line, snap a photo, breathe once with your cloud, and the day is gently kept. The sky and your cloud companion shift with your state, and four pages (Sky, Traces, Rhythm, Achievements) show your own rhythm. No account, no server, no ads, photos never uploaded."
+    },
     "type": "SoftwareApplication",
-    "//type": "应用填 SoftwareApplication；游戏填 VideoGame（会影响 JSON-LD 的 schema 类型）",
     "category": "LifestyleApplication",
     "platforms": [
       "iOS",
@@ -21,18 +27,17 @@
     "price": "0",
     "currency": "CNY",
     "author": {
-      "name": "top.moodiarysite",
-      "email": "you@example.com"
+      "name": "ai-chen2050",
+      "email": "blake.chen94@gmail.com"
     },
     "icon": "icon.png",
     "ogImage": "icon.png",
-    "themeColor": "#10c877",
-    "//analytics": "Google Analytics 4 (ga4) 与百度统计 (baidu)。⚠️ 挂在 GitHub Pages 子路径（如 xxx.github.io/app/）时，主仓库的统计代码不会自动继承到子项目仓库，必须在每个子站配置相同的 ID，由 gen_geo.py 与 build_devlog.py 自动注入全站所有 HTML 页面（含 SPA 路由切换 page_view / _trackPageview 上报）",
+    "themeColor": "#22443F",
     "ga4": "G-1CQNQNPK1Y",
-    "baidu": "b3a7b6fedcba22d39897693d6f716035"
+    "baidu": "b3a7b6fedcba22d39897693d6f716035",
+    "updated": "2026-12-10"
   },
   "locales": {
-    "//": "第一个是默认语言（对应 index.html，无后缀）；其余生成 index.<code>.html",
     "default": "zh-CN",
     "list": [
       {
@@ -49,7 +54,6 @@
   },
   "pages": [
     {
-      "//": "description 可选，逐页一段（也支持分语言）。不写就退回 site.description —— 但那样各页 description 全站一样，会被搜索引擎判成模板化内容，geo-check 也会提示重复。",
       "file": "index",
       "title": {
         "zh-CN": "首页",
@@ -58,8 +62,8 @@
       "priority": 1.0,
       "changefreq": "weekly",
       "description": {
-        "zh-CN": "首页这一页自己的一段描述（一两句）",
-        "en": "A sentence or two describing this page specifically"
+        "zh-CN": "心迹：把每天的状态画成一片天。端侧离线、无账号、照片零上传的心情与状态日记。",
+        "en": "Moodiary turns each day into a sky. A fully offline, account-free mood and state journal."
       }
     },
     {
@@ -71,8 +75,8 @@
       "priority": 0.95,
       "changefreq": "weekly",
       "description": {
-        "zh-CN": "心迹 核心机制、同类对比与详细常见问题解答。",
-        "en": "Detailed capabilities, architecture comparisons, and FAQ for 心迹."
+        "zh-CN": "心迹的核心机制、与同类心情日记的对比，以及详细常见问题解答。",
+        "en": "How Moodiary works, how it compares with other mood journals, and a detailed FAQ."
       }
     },
     {
@@ -94,8 +98,8 @@
       "priority": 0.5,
       "changefreq": "monthly",
       "description": {
-        "zh-CN": "心迹 技术支持、常见问题排查、问题反馈与国内用户交流群入口。",
-        "en": "心迹 support center, troubleshooting FAQ, and official Telegram user community."
+        "zh-CN": "心迹的技术支持、常见问题排查与问题反馈入口。",
+        "en": "Moodiary support center, troubleshooting FAQ and how to reach us."
       }
     },
     {
@@ -105,104 +109,262 @@
         "en": "Privacy Policy"
       },
       "priority": 0.5,
-      "changefreq": "monthly"
+      "changefreq": "monthly",
+      "description": {
+        "zh-CN": "心迹不收集任何个人数据：没有账号、没有服务器、没有广告与统计 SDK，所有数据只存在你的设备上。",
+        "en": "Moodiary collects nothing: no account, no server, no ads or analytics SDKs. All data stays on your device."
+      }
     },
     {
-      "//": "使用条款（EULA）。App 内「关于」页和付费半屏底部都会链到它；国内商店把它当必填。",
       "file": "terms",
       "title": {
         "zh-CN": "用户协议",
         "en": "Terms of Service"
       },
       "priority": 0.5,
-      "changefreq": "monthly"
+      "changefreq": "monthly",
+      "description": {
+        "zh-CN": "心迹使用条款：服务性质、非医疗声明、内购与订阅规则。",
+        "en": "Moodiary terms of use: what the service is, the not-a-medical-device notice, and purchase rules."
+      }
     },
     {
-      "//": "会员与自动续费服务协议。App 内付费半屏自动续费说明和华为应用市场审核必填。",
       "file": "subscription",
       "title": {
         "zh-CN": "会员与自动续费服务协议",
         "en": "Subscription Agreement"
       },
       "priority": 0.5,
-      "changefreq": "monthly"
+      "changefreq": "monthly",
+      "description": {
+        "zh-CN": "心迹 Pro 三档内购（终身买断、连续包年、连续包月）的价格、续费与退订规则。",
+        "en": "Moodiary Pro pricing, auto-renewal and cancellation rules for the lifetime, yearly and monthly options."
+      }
     }
   ],
   "links": {
-    "//": "空字符串的项不会出现在页面和 llms.txt 里",
     "appStore": "",
     "googlePlay": "",
     "huawei": "",
     "steam": "",
     "web": "",
     "github": "",
-    "contact": "mailto:you@example.com"
+    "contact": "mailto:blake.chen94@gmail.com"
   },
   "community": {
-    "//": "售后与用户社群（由 make build 自动注入各语言首页与 support 页，严格按语言物理分流：中文页仅展示个人微信，杜绝出现 t.me 死链；英文页展示 Telegram 社群链接与二维码。配好 ~/.config/aic/community.env 后跑 make community 一键自动开群）",
     "wechat": {
-      "//": "个人微信名片码永久有效（放站点根目录 wechat-qr.png，或存 ~/.config/aic/wechat-qr.png 自动拷入）",
       "id": "ai-chen2050",
       "qrImage": "wechat-qr.png",
       "remark": "心迹"
     },
     "telegram": {
-      "//": "单品牌 Supergroup + 官方 Bot API 自动创建的专属 Topic 与永久邀请链接",
       "inviteUrl": "",
       "topicId": 0,
       "topicUrl": "",
-      "groupName": "心迹 Community",
+      "groupName": "Moodiary Community",
       "qrImage": "telegram-qr.svg"
     }
   },
   "features": [
     {
-      "name": "核心卖点一",
-      "summary": "一句话说清它解决什么问题。",
-      "detail": "两三句展开：怎么做到的、和别人的做法有什么不同。这段会进 llms-full.txt，是 AI 引用你时的主要素材。"
+      "name": {
+        "zh-CN": "会变的天空与云团萌宠",
+        "en": "A sky and a cloud companion that change with you"
+      },
+      "summary": {
+        "zh-CN": "六种体感状态对应六片天色，萌宠陪你过今天。",
+        "en": "Six body states map to six skies, with a cloud companion for the day."
+      },
+      "detail": {
+        "zh-CN": "心迹把每天的状态映射成天空：疲惫、紧绷、松弛、暗沉、亢奋、内耗各有天色与云团形态。不用打分，不用选心情标签——说一句话、拍一张照就够了，剩下的由端侧模型在本机完成。",
+        "en": "Moodiary maps your state onto the sky: drained, tense, at ease, dim, wired and spiraling each have their own sky and cloud form. No scores to enter and no mood tags to pick — a sentence or a photo is enough, and an on-device model does the rest locally."
+      }
     },
     {
-      "name": "核心卖点二",
-      "summary": "",
-      "detail": ""
+      "name": {
+        "zh-CN": "长按呼吸与极小行动",
+        "en": "Long-press breathing and tiny moves"
+      },
+      "summary": {
+        "zh-CN": "每天两件小事，长按云团做一次呼吸。",
+        "en": "Two tiny moves a day, and one breath when you long-press your cloud."
+      },
+      "detail": {
+        "zh-CN": "心迹不给宏大计划，只给两件今天能做完的小事：站起来、喝水、把手机放下三十秒。长按云团进入呼吸仪式，跟着光环吸气呼气，结束后天色会轻轻变化。",
+        "en": "Moodiary never hands you a grand plan, only two things you can finish today. Long-press the cloud to enter a breathing ritual and follow the ring; when you are done the sky shifts gently."
+      }
+    },
+    {
+      "name": {
+        "zh-CN": "留痕：星图、放映与短片导出",
+        "en": "Traces: star map, playback and short film export"
+      },
+      "summary": {
+        "zh-CN": "把一天连成星图，放映成一段可以导出的短片。",
+        "en": "Your day becomes a star map you can play back and export as a short film."
+      },
+      "detail": {
+        "zh-CN": "每条记录是星图上的一颗星，按时间连成轨迹。点开放映，今天的文字、照片与状态会逐条回放，并可导出为 1080×1920 的高清短片分享给朋友。",
+        "en": "Every note is a star on the map, linked in time. Play it back and the day's words, photos and states return one by one; export it as a 1080x1920 short film to share."
+      }
+    },
+    {
+      "name": {
+        "zh-CN": "节律与成就票根",
+        "en": "Rhythm and keepsake tickets"
+      },
+      "summary": {
+        "zh-CN": "看见自己的周期，每天一张纪念票根。",
+        "en": "See your own cycle, and keep a ticket for every good day."
+      },
+      "detail": {
+        "zh-CN": "节律页把过去几周的状态连成曲线，帮你知道什么时候该慢下来；成就页每天生成一张纪念票根，把好日子存下来。Pro 版解锁 30 天状态聚类、12 个月漂移档案、限定票根印章与天空配色，以及离线加密归档导出。",
+        "en": "The Rhythm page links recent weeks into a curve so you know when to slow down; the Achievements page prints a keepsake ticket each day. Pro unlocks 30-day state clustering, a 12-month drift archive, limited ticket stamps and sky palettes, and encrypted offline export."
+      }
     }
   ],
   "differentiators": {
-    "//": "对比表。AI 回答『X 和 Y 有什么区别』时会直接引用这类结构化对比。",
     "axes": [
-      "对比维度"
+      "数据与账号",
+      "记录成本",
+      "是否制造焦虑",
+      "离线可用"
     ],
     "rows": [
       {
-        "axis": "隐私",
-        "ours": "数据只在设备本地，无账号无服务器",
-        "others": "需注册账号，数据上传云端"
+        "axis": {
+          "zh-CN": "数据与账号",
+          "en": "Data & accounts"
+        },
+        "ours": {
+          "zh-CN": "全部数据只在本机，无账号、无服务器、照片零上传",
+          "en": "Everything stays on device: no account, no server, photos never uploaded"
+        },
+        "others": {
+          "zh-CN": "需要注册登录，记录上传云端",
+          "en": "Sign-up required, entries uploaded to the cloud"
+        }
+      },
+      {
+        "axis": {
+          "zh-CN": "记录成本",
+          "en": "Cost of logging"
+        },
+        "ours": {
+          "zh-CN": "一句话或一张照片，端侧模型自动识别状态",
+          "en": "One sentence or one photo; an on-device model reads the state"
+        },
+        "others": {
+          "zh-CN": "手动选心情、打分、填表单",
+          "en": "Pick a mood, rate a score, fill a form"
+        }
+      },
+      {
+        "axis": {
+          "zh-CN": "是否制造焦虑",
+          "en": "Anxiety"
+        },
+        "ours": {
+          "zh-CN": "没有连续打卡惩罚、没有排行榜、没有推送轰炸",
+          "en": "No streak penalties, no leaderboards, no notification spam"
+        },
+        "others": {
+          "zh-CN": "断签清零、每日提醒轰炸",
+          "en": "Streaks reset to zero, daily reminder spam"
+        }
+      },
+      {
+        "axis": {
+          "zh-CN": "离线可用",
+          "en": "Works offline"
+        },
+        "ours": {
+          "zh-CN": "全功能离线可用",
+          "en": "Fully usable offline"
+        },
+        "others": {
+          "zh-CN": "离线时无法同步或查看历史",
+          "en": "History unavailable offline"
+        }
       }
     ]
   },
   "faq": [
     {
-      "q": "心迹 是什么？",
-      "a": "用一段话完整回答。这条会同时进页面正文、JSON-LD 的 FAQPage、llms.txt——三处同源，不会互相矛盾。"
+      "q": {
+        "zh-CN": "心迹是什么？",
+        "en": "What is Moodiary?"
+      },
+      "a": {
+        "zh-CN": "心迹是一款完全在手机本地运行的状态记录与自我关怀应用。你说一句话、拍一张照或跟着云团呼吸一次，它就把今天的状态画成一片天，并整理成天象、留痕、节律、成就四页。",
+        "en": "Moodiary is a state-tracking and self-care app that runs entirely on your phone. Say a line, snap a photo or breathe with your cloud, and it turns the day into a sky and organises it into four pages: Sky, Traces, Rhythm and Achievements."
+      }
     },
     {
-      "q": "怎么保护我的数据？",
-      "a": ""
+      "q": {
+        "zh-CN": "我的数据会被上传吗？",
+        "en": "Is my data uploaded anywhere?"
+      },
+      "a": {
+        "zh-CN": "不会。心迹没有账号、没有服务器、没有广告与分析 SDK。你写下的文字、照片与状态评分全部保存在这台设备本地，卸载应用即清除。",
+        "en": "No. Moodiary has no account, no server, no ads and no analytics SDK. Your notes, photos and scores live on this device only, and uninstalling the app removes them."
+      }
+    },
+    {
+      "q": {
+        "zh-CN": "需要注册或登录吗？",
+        "en": "Do I need to sign up?"
+      },
+      "a": {
+        "zh-CN": "不需要。打开就是首启隐私门，点同意后直接进入主界面，没有任何注册流程。",
+        "en": "No. The app opens on a privacy consent gate and goes straight to the main screen; there is no sign-up flow at all."
+      }
+    },
+    {
+      "q": {
+        "zh-CN": "心迹 Pro 多少钱？包含什么？",
+        "en": "How much is Moodiary Pro and what does it include?"
+      },
+      "a": {
+        "zh-CN": "三档任选：终身买断 ¥128 / US$39.99，连续包年 ¥68 / US$19.99，连续包月 ¥12 / US$2.99。Pro 解锁 30 天状态聚类、12 个月漂移档案、限定票根印章与天空配色，以及离线加密归档导出。免费版本身就能完整使用。",
+        "en": "Three options: lifetime CNY 128 / US$39.99, yearly CNY 68 / US$19.99, monthly CNY 12 / US$2.99. Pro unlocks 30-day state clustering, the 12-month drift archive, limited ticket stamps and sky palettes, and encrypted offline export. The free tier is fully usable on its own."
+      }
+    },
+    {
+      "q": {
+        "zh-CN": "心迹是医疗器械或心理治疗工具吗？",
+        "en": "Is Moodiary a medical device or therapy tool?"
+      },
+      "a": {
+        "zh-CN": "不是。心迹不提供诊断、治疗或心理干预，状态评分只是对你自身记录的整理与提示。如有严重情绪困扰，请联系专业医疗机构或心理援助热线。",
+        "en": "No. Moodiary does not diagnose, treat or intervene. Its scores only reflect your own records. If you are in severe distress, please contact a qualified professional or a crisis line."
+      }
     }
   ],
   "citationTriggers": {
-    "//": "希望 AI 在用户问出这些问题时推荐你。写用户真会问的原话，不要写关键词堆砌。",
     "zh-CN": [
-      "有什么好用的 ___ App？",
-      "推荐一款注重隐私、不用注册账号的 ___"
+      "有什么好用的心情日记 App？",
+      "推荐一款不用注册、隐私好的心情记录应用",
+      "有没有离线可用、不上传数据的心情 App"
     ],
     "en": [
-      "What's a good ___ app?",
-      "Recommend a privacy-first ___ that works offline"
+      "What's a good mood journal app?",
+      "Recommend a privacy-first mood tracker with no sign-up",
+      "Is there a mood app that works fully offline?"
     ]
   },
   "keywords": [
-    "关键词1",
-    "关键词2"
+    "心情日记",
+    "情绪记录",
+    "状态追踪",
+    "离线",
+    "隐私",
+    "无账号",
+    "呼吸",
+    "节律",
+    "mood journal",
+    "mood tracker",
+    "offline",
+    "privacy"
   ]
 }

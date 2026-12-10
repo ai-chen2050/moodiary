@@ -2,87 +2,117 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://example.com/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/index.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/index.en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/index.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/index.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://example.com/index.en.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/index.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/index.en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/index.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/index.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/index.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://example.com/geo.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/geo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/geo.en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/geo.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/geo.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/geo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/geo.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/geo.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://example.com/geo.en.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/geo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/geo.en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/geo.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/geo.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/geo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/geo.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/geo.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://example.com/devlog.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/devlog.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/devlog.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/devlog.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/devlog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/devlog.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/support.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/support.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/support.en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/support.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/support.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/support.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.com/support.en.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/support.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/support.en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/support.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/support.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/support.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/support.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.com/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/privacy.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.com/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/privacy.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/privacy.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.com/subscription.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://example.com/subscription.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/subscription.html"/>
+    <loc>https://ai-chen2050.github.io/moodiary/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/terms.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/terms.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://ai-chen2050.github.io/moodiary/terms.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/terms.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/terms.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://ai-chen2050.github.io/moodiary/subscription.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/subscription.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/subscription.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/subscription.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://ai-chen2050.github.io/moodiary/subscription.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ai-chen2050.github.io/moodiary/subscription.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-chen2050.github.io/moodiary/subscription.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-chen2050.github.io/moodiary/subscription.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

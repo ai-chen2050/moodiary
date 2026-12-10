@@ -51,6 +51,6 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
-Sitemap: https://example.com/llms.txt
-Sitemap: https://example.com/llms.en.txt
+Sitemap: https://ai-chen2050.github.io/moodiary/sitemap.xml
+Sitemap: https://ai-chen2050.github.io/moodiary/llms.txt
+Sitemap: https://ai-chen2050.github.io/moodiary/llms.en.txt
