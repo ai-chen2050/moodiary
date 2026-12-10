@@ -17,7 +17,8 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  # 手动 dispatch 补跑时，不要把刚由 push 触发的 run 取消掉。
+  cancel-in-progress: false
 
 jobs:
   check:
