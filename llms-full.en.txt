@@ -12,6 +12,7 @@
 - **Description**: Moodiary is a state-tracking and self-care app that runs entirely on your phone: say a line, snap a photo, breathe once with your cloud, and the day is gently kept. The sky and your cloud companion shift with your state, and four pages (Sky, Traces, Rhythm, Achievements) show your own rhythm. No account, no server, no ads, photos never uploaded.
 - **Platforms**: iOS / Android
 - **Developer**: ai-chen2050
+- **Telegram Community**: https://t.me/+aewyAQY7BHU5MzA1
 
 ---
 
