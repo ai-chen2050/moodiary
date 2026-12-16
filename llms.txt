@@ -8,6 +8,8 @@
 - **别名**: Moodiary, ai-stable
 - **定位**: 一片跟着你状态变化的天空
 - **平台**: iOS / Android
+- **App Store**: https://apps.apple.com/app/id6845472013
+- **华为应用市场**: https://appgallery.huawei.com/app/C120267269
 
 ## 核心功能 (Core Features)
 

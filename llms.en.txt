@@ -8,6 +8,8 @@
 - **Also known as**: 心迹, ai-stable
 - **Positioning**: A sky that shifts with how you feel
 - **Platforms**: iOS / Android
+- **App Store**: https://apps.apple.com/app/id6845472013
+- **Huawei AppGallery**: https://appgallery.huawei.com/app/C120267269
 - **Telegram Community**: https://t.me/+aewyAQY7BHU5MzA1
 
 ## Core Features
